@@ -1,0 +1,7 @@
+1. The Student Performance dataset contains 33 columns with academic and demographic information.
+2. Most columns do not have missing values, indicating good data quality.
+3. Math, Reading, and Writing scores show near-normal distributions.
+4. Outliers were detected using the Interquartile Range (IQR) method.
+5. Outliers were handled using the capping technique instead of removing records.
+6. A strong positive correlation was observed between Reading and Writing scores.
+7. The cleaned dataset was successfully exported for further analysis.
